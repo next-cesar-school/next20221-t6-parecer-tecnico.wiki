@@ -14,6 +14,8 @@ Welcome to the next20221-t6-parecer-tecnico wiki!
 
 ## [Desenvolvimento Web com Python (Flask Framework)](https://www.youtube.com/watch?v=rGT5lG71pMQ)
 
+## [How to set up and use Environment Variables with Python](https://www.youtube.com/watch?v=3EuB7J5BnjE)
+
 # Arquivos:
 
 ## [Diagrama Parecer.pdf](https://github.com/next-cesar-school/next20221-t6-parecer-tecnico/files/8895103/Diagrama.Parecer.pdf)
